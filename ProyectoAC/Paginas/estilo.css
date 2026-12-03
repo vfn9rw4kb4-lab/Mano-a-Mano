@@ -1,0 +1,330 @@
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.encabezado {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 25px;
+    background-color: rgba(45, 106, 79, 0.96);
+}
+
+.titulo-pagina {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
+}
+
+.menu-horizontal ul {
+    list-style: none !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-horizontal li {
+    list-style: none !important;
+    display: inline-block;
+}
+
+.menu-horizontal a {
+    color: #ffffff !important;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    display: block;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.menu-horizontal a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+/* =========================================
+   MARQUESINA Y ANIMACIONES CSS (@keyframes)
+   ========================================= */
+.marquesina {
+  background-color: rgba(45, 106, 79, 0.96);
+  color: #fcfdfe;
+  font-weight: bold;
+  padding: 10px 0;
+  overflow: hidden; /* Oculta el texto cuando sale de los bordes */
+  white-space: nowrap;
+}
+
+.texto-marquesina {
+  display: inline-block;
+  padding-left: 100%;
+  animation: desplazarMarquesina 18s linear infinite;
+}
+
+/* Pausa la marquesina si el usuario pasa el mouse encima para leer mejor */
+.marquesina:hover .texto-marquesina {
+  animation-play-state: paused;
+}
+
+@keyframes desplazarMarquesina {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Animación de entrada para el título */
+.titulo-animado {
+  animation: aparecerSubiendo 1s ease-out forwards;
+}
+
+@keyframes aparecerSubiendo {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   SECCIÓN INICIO, MP3 Y VIDEO (RESPONSIVO)
+   ========================================= */
+.seccion-inicio {
+  display: flex;
+  flex-wrap: wrap; /* Permite que bajen en pantallas pequeñas */
+  gap: 30px;
+  align-items: center;
+  padding: 50px 8%;
+  background-color: #f8f9fa;
+}
+
+.contenido-principal,
+.caja-video {
+  flex: 1 1 350px; /* Se reparten el espacio y se apilan en celular */
+}
+
+.contenido-principal h1 {
+  color: #2d6a4f;
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.contenido-principal p {
+  line-height: 1.6;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+.caja-audio {
+  background-color: #ffffff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border-left: 5px solid #2d6a4f;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.caja-video h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #384e78;
+}
+
+.caja-audio audio {
+  width: 100%;
+}
+
+.caja-video iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+/* =========================================
+   MARCOS Y SECCIONES DE APOYO
+   ========================================= */
+.seccion-bloques,
+.seccion-galeria {
+  padding: 50px 8%;
+}
+
+.seccion-bloques h2,
+.seccion-galeria h2 {
+  color: #2d6a4f;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.rejilla-marcos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* MARCO */
+.marco {
+  background-color: #ffffff;
+  border: 2px solid #2d6a4f;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 6px 14px rgba(11, 94, 56, 0.336);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.marco:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.14);
+}
+
+.marco h3 {
+  color: #1b263b;
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   GALERÍA, MÁSCARA, OPACIDAD Y TRANSICIÓN
+   ========================================= */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta-foto {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #d8e2dc;
+}
+
+.foto-mascara {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  opacity: 0.85; /* Opacidad inicial */
+  border-radius: 12px;
+  -webkit-mask-image: radial-gradient(circle, #000 72%, rgba(0, 0, 0, 0.25) 100%);
+  mask-image: radial-gradient(circle, #000 72%, rgba(0, 0, 0, 0.25) 100%);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.tarjeta-foto:hover .foto-mascara {
+  opacity: 1; /* Opacidad completa al pasar el cursor */
+  transform: scale(1.03);
+}
+
+.tarjeta-foto figcaption {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #1b263b;
+}
+/* =========================================
+   FORMULARIOS RESPONSIVOS
+   ========================================= */
+.seccion-formularios {
+  padding: 50px 8%;
+  background-color: #f8f9fa;
+}
+
+.seccion-formularios h2 {
+  color: #2d6a4f;
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+}
+
+.subtitulo-form {
+  color: #444444;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.rejilla-formularios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 26px;
+}
+
+.tarjeta-form {
+  background-color: #ffffff;
+  border: 1px solid #d8e2dc;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tarjeta-form h3 {
+  color: #1b263b;
+  margin-bottom: 4px;
+}
+
+.tarjeta-form label {
+  font-weight: bold;
+  font-size: 0.92rem;
+  color: #1b263b;
+}
+
+.tarjeta-form input,
+.tarjeta-form select,
+.tarjeta-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #b7c4bd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-form input:focus,
+.tarjeta-form select:focus,
+.tarjeta-form textarea:focus {
+  outline: none;
+  border-color: #2d6a4f;
+  box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.18);
+}
+
+.btn-enviar {
+  margin-top: 8px;
+  padding: 12px 18px;
+  background-color: #2d6a4f;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  opacity: 0.95;
+  transition: background-color 0.3s ease, opacity 0.3s ease, transform 0.2s ease;
+}
+
+.btn-enviar:hover {
+  background-color: #1b4332;
+  opacity: 1;
+  transform: translateY(-2px);
+}

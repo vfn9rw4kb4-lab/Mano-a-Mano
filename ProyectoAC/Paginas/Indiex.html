@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mano a Mano</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body id="top">
+    <header class="encabezado">
+  <h1 class="titulo-pagina">Mano a Mano: Red comunitaria solidaria</h1>
+  
+  <nav class="menu-horizontal">
+    <ul>
+      <li><a href="#top">Inicio</a></li>
+      <li><a href="#donaciones">Necesidades y Donaciones</a></li>
+      <li><a href="#colectas">Colectas y Voluntariado</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#formularios">Participar</a></li>
+    </ul>
+  </nav>
+</header>
+    <div class="marquesina">
+        <p class="texto-marquesina">
+            ¡Fomentamos la soliradidad y el apoyo mutuo!
+        </p>
+    </div>
+    <main>
+        <section id="inicio" class="seccion-inicio">
+            <div class="contenido-principal">
+                <h1 class="titulo-animado">Mano a Mano: Red comunitaria Solidaria</h1>
+                <p>
+                    Conectamos a familias que necesitan ropa, alimentos o utiles escolares con personas que desen doanr articulos en buen estado, ademas  de organizar colectas y jornadas de voluntariado.
+                </p>
+
+                <div class="caja-audio">
+                    <h3>Escucha nuesto mensaje comunitario</h3>
+                    <audio controls>
+                        <source src="saludocreado.mp3.mp3">
+                        Tu navegador no soporta el elemento de audio :/
+                    </audio>
+                </div>
+            </div>
+
+            <div class="caja-video">
+                <h3>Mira este corto sobre la soliradidad!</h3>
+                <h6>Creditos a:Conceptos Básicos</h6>
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/GxXCnWObLY0?si=LvHvWfo6wGzuOF6O" title="YouTube video player"
+                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    
+                
+            </div>
+        </section>
+        <!-- MARCOS: NECESIDADES Y DONACIONES + COLECTAS -->
+<section id="donaciones" class="seccion-bloques">
+  <h2>Necesidades y Donaciones</h2>
+  <div class="rejilla-marcos">
+    <article class="marco">
+      <h3>Lo que se necesita</h3>
+      <p>Ropa de abrigo, alimentos no perecederos y útiles escolares para familias de la comunidad.</p>
+    </article>
+
+    <article class="marco">
+      <h3>Lo que se ofrece</h3>
+      <p>Artículos en buen estado listos para tener una segunda vida y evitar el desperdicio.</p>
+    </article>
+  </div>
+</section>
+
+<section id="colectas" class="seccion-bloques">
+  <h2>Colectas y Voluntariado</h2>
+  <div class="rejilla-marcos">
+    <article class="marco">
+      <h3>Colecta de alimentos y ropa</h3>
+      <p>Puntos de acopio comunitarios y fechas para acercar apoyos.</p>
+    </article>
+
+    <article class="marco">
+      <h3>Jornadas de voluntariado</h3>
+      <p>Participa clasificando donaciones, organizando paquetes o apoyando en logística.</p>
+    </article>
+  </div>
+</section>
+
+<!-- GALERÍA CON MÁSCARAS, OPACIDAD Y TRANSICIÓN -->
+<section id="galeria" class="seccion-galeria">
+  <h2>Galería Comunitaria</h2>
+  <div class="galeria">
+    <figure class="tarjeta-foto">
+      <img src="https://img.magnific.com/fotos-premium/persona-que-dona-ropa-articulos-hogar-centro-donacion-que-ayuda-familias-necesitadas_1314467-218117.jpg" alt="Donación de ropa" class="foto-mascara">
+      <figcaption>Ropa en buen estado</figcaption>
+    </figure>
+
+    <figure class="tarjeta-foto">
+      <img src="https://img.freepik.com/foto-gratis/voluntarios-recolectando-donaciones-alimentos-cerca_23-2149182032.jpg?w=1380&t=st=1691021014~exp=1691021614~hmac=0e7d429a0bba3606fb380ca021cfabe4b821e4eb52f5216ba6453a6522ea5e1d" alt="Colecta de alimentos" class="foto-mascara">
+      <figcaption>Colecta de alimentos</figcaption>
+    </figure>
+
+    <figure class="tarjeta-foto">
+      <img src="https://www.cilsa.org/wp-content/uploads/2023/02/imagen_353253-1.jpg" alt="Útiles escolares" class="foto-mascara">
+      <figcaption>Útiles escolares</figcaption>
+    </figure>
+  </div>
+</section>
+<!-- FORMULARIOS DE PARTICIPACIÓN -->
+<section id="formularios" class="seccion-formularios">
+  <h2>Participa: Pedir Ayuda, Donar o ser Voluntario</h2>
+  <p class="subtitulo-form">
+    Completa el formulario correspondiente para publicar lo que necesitas o deseas donar, o para sumarte a una colecta o voluntariado.
+  </p>
+
+  <div class="rejilla-formularios">
+    <!-- FORMULARIO 1: NECESIDADES Y DONACIONES -->
+    <form class="tarjeta-form" action="#" method="post">
+      <h3>Publicar necesidad o donación</h3>
+
+      <label for="nombre-usuario">Tu nombre</label>
+      <input type="text" id="nombre-usuario" name="nombre-usuario" placeholder="Ej. Valeria López" required>
+
+      <label for="tipo-accion">¿Qué deseas hacer?</label>
+      <select id="tipo-accion" name="tipo-accion" required>
+        <option value="">Selecciona una opción</option>
+        <option value="necesito">Publicar algo que necesito</option>
+        <option value="dono">Ofrecer algo para donar</option>
+      </select>
+
+      <label for="categoria-articulo">Categoría</label>
+      <select id="categoria-articulo" name="categoria-articulo">
+        <option value="ropa">Ropa en buen estado</option>
+        <option value="alimentos">Alimentos no perecederos</option>
+        <option value="utiles">Útiles escolares</option>
+        <option value="basicos">Artículos básicos</option>
+      </select>
+
+      <label for="descripcion-articulo">Descripción y estado del artículo</label>
+      <textarea id="descripcion-articulo" name="descripcion-articulo" rows="4" placeholder="Describe qué necesitas o qué vas a donar, talla o cantidad..." required></textarea>
+
+      <button type="submit" class="btn-enviar">Publicar en la red</button>
+    </form>
+
+    <!-- FORMULARIO 2: COLECTAS Y VOLUNTARIADO -->
+    <form class="tarjeta-form" action="#" method="post">
+      <h3>Colectas y voluntariado</h3>
+
+      <label for="nombre-voluntario">Tu nombre</label>
+      <input type="text" id="nombre-voluntario" name="nombre-voluntario" placeholder="Ej. Mateo Ruiz" required>
+
+      <label for="correo-voluntario">Correo o teléfono de contacto</label>
+      <input type="text" id="correo-voluntario" name="correo-voluntario" placeholder="Ej. correo@ejemplo.com" required>
+
+      <label for="actividad-elegida">¿En qué quieres participar?</label>
+      <select id="actividad-elegida" name="actividad-elegida" required>
+        <option value="">Elige una actividad</option>
+        <option value="colecta-alimentos">Colecta de alimentos</option>
+        <option value="colecta-ropa">Donación y clasificación de ropa</option>
+        <option value="voluntariado">Voluntariado comunitario</option>
+      </select>
+
+      <label for="notas-extra">Disponibilidad o comentarios</label>
+      <textarea id="notas-extra" name="notas-extra" rows="4" placeholder="Indica días disponibles, ideas para colectas o dudas..."></textarea>
+
+      <button type="submit" class="btn-enviar">Registrar participación</button>
+    </form>
+  </div>
+</section>
+        
+    </main>
+
+    <script>
+  function descargarBlocDeNotas(nombreArchivo, contenido) {
+    const blob = new Blob([contenido], { type: "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const enlace = document.createElement("a");
+
+    enlace.href = url;
+    enlace.download = nombreArchivo;
+    document.body.appendChild(enlace);
+    enlace.click();
+
+    document.body.removeChild(enlace);
+    URL.revokeObjectURL(url);
+  }
+
+  // Formulario 1: Necesidades y Donaciones
+  const formDonaciones = document.querySelectorAll(".tarjeta-form")[0];
+  formDonaciones.addEventListener("submit", function (evento) {
+    evento.preventDefault(); // Evita que la página se recargue antes de descargar
+
+    const nombre = document.getElementById("nombre-usuario").value;
+    const accion = document.getElementById("tipo-accion").value;
+    const categoria = document.getElementById("categoria-articulo").value;
+    const descripcion = document.getElementById("descripcion-articulo").value;
+
+    const textoTxt =
+      "=== MANO A MANO: NECESIDAD O DONACIÓN ===\r\n" +
+      "Nombre: " + nombre + "\r\n" +
+      "Acción: " + accion + "\r\n" +
+      "Categoría: " + categoria + "\r\n" +
+      "Descripción y estado: " + descripcion + "\r\n";
+
+    descargarBlocDeNotas("registro-donacion-necesidad.txt", textoTxt);
+    formDonaciones.reset();
+  });
+
+  // Formulario 2: Colectas y Voluntariado
+  const formVoluntariado = document.querySelectorAll(".tarjeta-form")[1];
+  formVoluntariado.addEventListener("submit", function (evento) {
+    evento.preventDefault();
+
+    const nombre = document.getElementById("nombre-voluntario").value;
+    const contacto = document.getElementById("correo-voluntario").value;
+    const actividad = document.getElementById("actividad-elegida").value;
+    const notas = document.getElementById("notas-extra").value;
+
+    const textoTxt =
+      "=== MANO A MANO: COLECTAS Y VOLUNTARIADO ===\r\n" +
+      "Nombre: " + nombre + "\r\n" +
+      "Contacto: " + contacto + "\r\n" +
+      "Actividad: " + actividad + "\r\n" +
+      "Disponibilidad / comentarios: " + notas + "\r\n";
+
+    descargarBlocDeNotas("registro-voluntariado-colecta.txt", textoTxt);
+    formVoluntariado.reset();
+  });
+</script>
+<h3>Creditos:</h3>
+<p>Nombre:Vazquez Gastelum Elena Elizabeth
+   Grupo:5-A de Programacion
+   Fecha:03/12/26
+</p>
+</body>
+</html>
